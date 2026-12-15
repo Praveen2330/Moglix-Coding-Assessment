@@ -37,6 +37,6 @@ The tests cover empty input, nested and consecutive valid parentheses, and unmat
 | --- | ---: |
 | `(()` | 2 |
 | `)()())` | 4 |
-| `` (empty string) | 0 |
+| *(empty string)* | 0 |
 | `()(())` | 6 |
 | `(((` | 0 |
